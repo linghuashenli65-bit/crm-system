@@ -1,0 +1,48 @@
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info
+.mypy_cache
+.pytest_cache
+.coverage
+htmlcov
+.venv
+venv
+.env
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Git
+.git
+.gitignore
+
+# Tests
+tests
+*.test.py
+test_*.py
+
+# Documentation
+*.md
+!README.md
+
+# Logs
+logs
+*.log
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Misc
+*.bak
+*.tmp
+openapi.json
+uvicorn.conf.py
